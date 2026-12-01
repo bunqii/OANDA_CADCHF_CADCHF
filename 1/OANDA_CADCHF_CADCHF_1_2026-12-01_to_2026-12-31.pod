@@ -1,0 +1,65 @@
+{
+  "pod_version": "4.0",
+  "instrument": "CAD_CHF",
+  "granularity": "M1",
+  "chunk_start": "2026-12-01",
+  "chunk_end": "2026-12-31",
+  "parquet_file": "OANDA_CADCHF_CADCHF_1_2026-12-01_to_2026-12-31.parquet",
+  "data_file": "OANDA_CADCHF_CADCHF_1_2026-12-01_to_2026-12-31.parquet",
+  "row_count": 997,
+  "first_candle": {
+    "time": 1796083200,
+    "Time": "2026-12-01T00:00:00.000000000Z",
+    "open": 0.58925,
+    "high": 0.58927,
+    "low": 0.58916,
+    "close": 0.58918,
+    "volume": 33
+  },
+  "last_candle": {
+    "time": 1796143620,
+    "Time": "2026-12-01T16:47:00.000000000Z",
+    "open": 0.59404,
+    "high": 0.59404,
+    "low": 0.59387,
+    "close": 0.59387,
+    "volume": 7
+  },
+  "csv_file": "OANDA_CADCHF_CADCHF_1_2026-12-01_to_2026-12-31.parquet",
+  "csv_row_count": 997,
+  "csv_first_candle": {
+    "time": 1796083200,
+    "Time": "2026-12-01T00:00:00.000000000Z",
+    "open": 0.58925,
+    "high": 0.58927,
+    "low": 0.58916,
+    "close": 0.58918,
+    "volume": 33
+  },
+  "csv_last_candle": {
+    "time": 1796143620,
+    "Time": "2026-12-01T16:47:00.000000000Z",
+    "open": 0.59404,
+    "high": 0.59404,
+    "low": 0.59387,
+    "close": 0.59387,
+    "volume": 7
+  },
+  "status": "VERIFIED_PARTIAL",
+  "verified_at": "2026-12-01T16:48:55.000000000Z",
+  "generated_at": "2026-12-01T16:48:55.000000000Z",
+  "download_request": {
+    "total_api_blocks_in_run": 1,
+    "chunk_api_blocks": 1,
+    "chunk_permanent_errors": 0,
+    "permanent_error_details": [],
+    "all_block_outcomes": [
+      {
+        "from": "2026-12-01T00:00:00Z",
+        "to": "2026-12-01T16:48:00Z",
+        "code": 200,
+        "msg": "OK"
+      }
+    ]
+  }
+}
